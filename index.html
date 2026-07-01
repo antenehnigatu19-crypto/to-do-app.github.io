@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to-do App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="app">
+        <h1 class="app-header">to-do App</h1>
+        <div class="progress-area">
+            <div class="progress-bar">
+                <h2>keep going!</h2>
+
+                <span class="progress-con">
+                    <span id="progress" class="progress-line"></span>
+                </span>
+            </div>
+            <div class="progress-count">
+                <span class="count" id="count">0 / 0</span>
+            </div>
+        </div>
+        <div class="input-area">
+            <input type="text" placeholder="add task here..." class="input-box" id="input">
+            <button class="add-btn" id="add-btn">add</button>
+        </div>
+        <ul class="task-area" id="task-area">
+            <img src="./empty image.png" alt="empty" width="150px" class="empty-img">
+
+        </ul>
+    </div>
+    <div class="alert-con">
+        <div class="alert">
+            <span class="alert-icon">😀</span>
+            <h2 class="alert-header">congragulation!</h2>
+            <p class="alert-message">bravo you do it all of them you do good</p>
+            <div class="alert-btns">
+                <button class="preview-btn" onclick="previewTaskList()">preview</button>
+                <button class="next-btn" onclick="nextTaskList()">make next</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
